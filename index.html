@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WakaUltiverse | 2027 Curated Getaways, Nigerian Flights & Visa Concierge</title>
+  <meta name="description" content="Book 2027 curated travel packages to Malaysia & Singapore, Rome & Barcelona, Kigali, and Doha, plus Nigerian domestic flights and global visa assistance with WakaUltiverse." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0F19',
+            charcoal: '#131926',
+            gold: {
+              400: '#E5C158',
+              500: '#D4AF37',
+              600: '#B59224',
+            },
+            alabaster: '#FAF9F6',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    .glass-nav {
+      background: rgba(11, 15, 25, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #B59224 100%);
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-obsidian font-sans antialiased selection:bg-gold-500 selection:text-obsidian">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 glass-nav border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-lg gold-gradient flex items-center justify-center text-obsidian font-serif font-bold text-xl shadow-md">
+          W
+        </div>
+        <div>
+          <span class="font-serif text-xl font-bold tracking-wider text-white block leading-none">WAKA<span class="text-gold-400">ULTIVERSE</span></span>
+          <span class="text-[10px] uppercase tracking-[0.25em] text-gray-400 block mt-0.5">Travel & Concierge</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="#packages" class="hover:text-gold-400 transition">2027 Packages</a>
+        <a href="#flights" class="hover:text-gold-400 transition">Local Flights</a>
+        <a href="#visa" class="hover:text-gold-400 transition">Visa Assistance</a>
+        <a href="#contact" class="hover:text-gold-400 transition">Contact</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="hidden md:flex items-center gap-4">
+        <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20would%20like%20to%20make%20a%20travel%20inquiry." target="_blank" rel="noopener noreferrer"
+           class="gold-gradient text-obsidian font-semibold text-sm px-5 py-2.5 rounded-full flex items-center gap-2 hover:opacity-95 transition shadow-lg shadow-gold-500/20">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          WhatsApp Us
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-white p-2 rounded-lg hover:bg-white/10" aria-label="Toggle Menu">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-obsidian border-b border-white/10 px-6 py-5 space-y-4">
+      <a href="#packages" class="block text-gray-200 hover:text-gold-400 font-medium">2027 Curated Packages</a>
+      <a href="#flights" class="block text-gray-200 hover:text-gold-400 font-medium">Local Flights (Nigeria)</a>
+      <a href="#visa" class="block text-gray-200 hover:text-gold-400 font-medium">Visa Assistance</a>
+      <a href="#contact" class="block text-gray-200 hover:text-gold-400 font-medium">Contact</a>
+      <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20would%20like%20to%20make%20a%20travel%20inquiry." target="_blank" rel="noopener noreferrer"
+         class="gold-gradient text-obsidian font-semibold text-sm px-5 py-3 rounded-xl flex items-center justify-center gap-2 w-full">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        Chat on WhatsApp (+234 902 150 5584)
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative min-h-[90vh] flex items-center bg-obsidian text-white pt-20 overflow-hidden">
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1920&q=80"
+           alt="Aerial flight above clouds at sunset"
+           onerror="this.style.display='none'"
+           class="w-full h-full object-cover opacity-35" />
+      <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/85 to-obsidian/50"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold-500/30 text-gold-400 text-xs font-semibold uppercase tracking-widest mb-6">
+          <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
+          2027 International & Valentine's Packages Open
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl font-bold leading-tight tracking-tight mb-6">
+          Seamless Journeys, <br />
+          <span class="text-gold-400 italic">Curated Without Compromise.</span>
+        </h1>
+
+        <p class="text-gray-300 text-lg sm:text-xl leading-relaxed mb-10 max-w-2xl">
+          From multi-country escapes across Rome & Barcelona and Malaysia & Singapore to Valentine's getaways in Kigali and Doha, Nigerian domestic flights, and global visa support.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#packages"
+             class="gold-gradient text-obsidian font-bold px-8 py-4 rounded-full text-center hover:opacity-95 transition shadow-xl shadow-gold-500/20 flex items-center justify-center gap-2">
+            Explore 2027 Packages
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20need%20help%20planning%20a%20trip." target="_blank" rel="noopener noreferrer"
+             class="bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold px-8 py-4 rounded-full text-center transition flex items-center justify-center gap-2">
+            <i data-lucide="phone-call" class="w-4 h-4 text-gold-400"></i>
+            Speak to a Travel Advisor
+          </a>
+        </div>
+
+        <!-- Quick Trust Strip -->
+        <div class="grid grid-cols-3 gap-6 mt-14 pt-8 border-t border-white/10 max-w-xl">
+          <div>
+            <p class="text-2xl font-serif font-bold text-gold-400">Jan & Feb '27</p>
+            <p class="text-xs text-gray-400 mt-1">Dual & Valentine's Tours</p>
+          </div>
+          <div>
+            <p class="text-2xl font-serif font-bold text-white">All Routes</p>
+            <p class="text-xs text-gray-400 mt-1">Nigerian Domestic Flights</p>
+          </div>
+          <div>
+            <p class="text-2xl font-serif font-bold text-white">End-to-End</p>
+            <p class="text-xs text-gray-400 mt-1">Global Visa Assistance</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated 2027 Travel Packages -->
+  <section id="packages" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6">
+      <div>
+        <span class="text-gold-600 font-bold text-xs uppercase tracking-[0.25em]">2027 Exclusive Departures</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-obsidian mt-2">Curated Holiday & Valentine's Packages</h2>
+      </div>
+      <p class="text-gray-600 max-w-md text-sm sm:text-base">
+        All starting rates are per person sharing and subject to flight and hotel availability at confirmation. Custom couple or group upgrades available.
+      </p>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div class="flex flex-wrap items-center gap-3 mb-12" id="package-filters">
+      <button type="button" data-filter="all"
+              class="filter-btn bg-obsidian text-white font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition">
+        All Packages (4)
+      </button>
+      <button type="button" data-filter="dual"
+              class="filter-btn bg-white text-obsidian border border-gray-300 hover:border-obsidian font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition">
+        Dual Destinations (2)
+      </button>
+      <button type="button" data-filter="valentines"
+              class="filter-btn bg-white text-obsidian border border-gray-300 hover:border-obsidian font-semibold text-xs sm:text-sm px-5 py-2.5 rounded-full transition">
+        Valentine's Specials (3)
+      </button>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 lg:gap-10">
+      <!-- Package 1: Malaysia & Singapore (Dual Destination) -->
+      <div data-category="dual" class="package-card group bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative h-72 bg-charcoal overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=80"
+               alt="Singapore Marina Bay waterfront skyline at twilight"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/20 to-transparent"></div>
+          <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+            <span class="bg-obsidian/85 backdrop-blur-md text-gold-400 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full border border-gold-500/30">
+              15th – 21st Jan 2027 • 6 Nights
+            </span>
+            <span class="bg-gold-500 text-obsidian text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+              Dual Destination
+            </span>
+          </div>
+          <div class="absolute bottom-4 left-6 right-6 text-white">
+            <p class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Southeast Asia Twin-City Tour</p>
+            <h3 class="font-serif text-3xl font-bold">Malaysia & Singapore</h3>
+          </div>
+        </div>
+
+        <div class="p-8 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-baseline gap-2 pb-6 mb-6 border-b border-gray-100">
+              <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">Starting from</span>
+              <span class="font-serif text-3xl sm:text-4xl font-bold text-obsidian">₦4,500,000</span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-gray-700 mb-8">
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>6 Nights Split Stay</strong> across Kuala Lumpur & Singapore with daily breakfast</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>International Flights, Inter-City Transfer</strong> & private airport pickups</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Guided City Excursions</strong> covering Petronas Twin Towers, Batu Caves & Marina Bay</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Malaysia & Singapore Entry / Visa Support</strong> & travel documentation guidance</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20want%20to%20book%20the%20Dual%20Destination%20Malaysia%20%26%20Singapore%20Package%20(15th%20-%2021st%20January%202027%2C%20starting%20from%20%E2%82%A64%2C500%2C000)."
+               target="_blank" rel="noopener noreferrer"
+               class="flex-1 bg-obsidian hover:bg-charcoal text-white font-semibold py-3.5 px-6 rounded-xl text-center transition flex items-center justify-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-gold-400"></i>
+              Book on WhatsApp
+            </a>
+            <a href="mailto:contact@wakaultiverse.com?subject=Malaysia%20%26%20Singapore%20Dual%20Package%20Inquiry%20(Jan%2015-21%2C%202027)"
+               class="py-3.5 px-5 rounded-xl border border-gray-300 hover:border-obsidian text-obsidian font-medium text-center transition text-sm flex items-center justify-center gap-1.5">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 2: Rome & Barcelona (Dual Destination + Valentine's) -->
+      <div data-category="dual valentines" class="package-card group bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative h-72 bg-charcoal overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=80"
+               alt="Colosseum in Rome at golden hour"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/20 to-transparent"></div>
+          <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+            <span class="bg-obsidian/85 backdrop-blur-md text-gold-400 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full border border-gold-500/30">
+              12th – 18th Feb 2027 • 6 Nights
+            </span>
+            <span class="bg-gold-500 text-obsidian text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">
+              Dual Destination
+            </span>
+          </div>
+          <div class="absolute bottom-4 left-6 right-6 text-white">
+            <p class="text-xs uppercase tracking-widest text-gold-400 font-semibold">European Valentine's Escape</p>
+            <h3 class="font-serif text-3xl font-bold">Rome & Barcelona</h3>
+          </div>
+        </div>
+
+        <div class="p-8 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-baseline gap-2 pb-6 mb-6 border-b border-gray-100">
+              <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">Starting from</span>
+              <span class="font-serif text-3xl sm:text-4xl font-bold text-obsidian">₦4,700,000</span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-gray-700 mb-8">
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>6 Nights Boutique Hotel Stay</strong> split between Rome (Italy) & Barcelona (Spain) with breakfast</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Return Flights, Rome–Barcelona Intra-Europe Flight</strong> & private airport transfers</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Guided Landmark Tours</strong> of Ancient Rome, Sagrada Familia & Gothic Quarter</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Schengen Visa Application Assistance</strong> & Valentine's dinner reservation support</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20want%20to%20book%20the%20Dual%20Destination%20Rome%20%26%20Barcelona%20Package%20(12th%20-%2018th%20February%202027%2C%20starting%20from%20%E2%82%A64%2C700%2C000)."
+               target="_blank" rel="noopener noreferrer"
+               class="flex-1 bg-obsidian hover:bg-charcoal text-white font-semibold py-3.5 px-6 rounded-xl text-center transition flex items-center justify-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-gold-400"></i>
+              Book on WhatsApp
+            </a>
+            <a href="mailto:contact@wakaultiverse.com?subject=Rome%20%26%20Barcelona%20Dual%20Package%20Inquiry%20(Feb%2012-18%2C%202027)"
+               class="py-3.5 px-5 rounded-xl border border-gray-300 hover:border-obsidian text-obsidian font-medium text-center transition text-sm flex items-center justify-center gap-1.5">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 3: Kigali (Valentine's) -->
+      <div data-category="valentines" class="package-card group bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative h-72 bg-charcoal overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1618828665011-0abd973f7bb8?auto=format&fit=crop&w=1200&q=80"
+               alt="Kigali Rwanda lush rolling hills and skyline"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/20 to-transparent"></div>
+          <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+            <span class="bg-obsidian/85 backdrop-blur-md text-gold-400 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full border border-gold-500/30">
+              13th – 17th Feb 2027 • 4 Nights
+            </span>
+          </div>
+          <div class="absolute bottom-4 left-6 right-6 text-white">
+            <p class="text-xs uppercase tracking-widest text-gold-400 font-semibold">East Africa Valentine's Getaway</p>
+            <h3 class="font-serif text-3xl font-bold">Kigali, Rwanda</h3>
+          </div>
+        </div>
+
+        <div class="p-8 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-baseline gap-2 pb-6 mb-6 border-b border-gray-100">
+              <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">Starting from</span>
+              <span class="font-serif text-3xl sm:text-4xl font-bold text-obsidian">₦1,800,000</span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-gray-700 mb-8">
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>4 Nights Accommodation</strong> in a curated 4/5-star Kigali hotel with daily breakfast</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Return Flight Ticket</strong> options & seamless private airport transfers</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Guided Kigali City Tour</strong> & cultural heritage experience</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Romantic Valentine's Dinner</strong> reservation & visa-free entry support for Nigerians</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20want%20to%20book%20the%20Valentine's%20Kigali%20Package%20(13th%20-%2017th%20Feb%202027%2C%204%20nights%20starting%20from%20%E2%82%A61%2C800%2C000)."
+               target="_blank" rel="noopener noreferrer"
+               class="flex-1 bg-obsidian hover:bg-charcoal text-white font-semibold py-3.5 px-6 rounded-xl text-center transition flex items-center justify-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-gold-400"></i>
+              Book Kigali on WhatsApp
+            </a>
+            <a href="mailto:contact@wakaultiverse.com?subject=Valentine's%20Kigali%20Package%20Inquiry%20(Feb%2013-17%2C%202027)"
+               class="py-3.5 px-5 rounded-xl border border-gray-300 hover:border-obsidian text-obsidian font-medium text-center transition text-sm flex items-center justify-center gap-1.5">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Package 4: Qatar (Valentine's) -->
+      <div data-category="valentines" class="package-card group bg-white rounded-3xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative h-72 bg-charcoal overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1559564484-e48b3e040ff4?auto=format&fit=crop&w=1200&q=80"
+               alt="Doha Qatar waterfront skyline at dusk"
+               onerror="this.style.display='none'"
+               class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/20 to-transparent"></div>
+          <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+            <span class="bg-obsidian/85 backdrop-blur-md text-gold-400 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full border border-gold-500/30">
+              13th – 17th Feb 2027 • 4 Nights
+            </span>
+          </div>
+          <div class="absolute bottom-4 left-6 right-6 text-white">
+            <p class="text-xs uppercase tracking-widest text-gold-400 font-semibold">Arabian Gulf Valentine's Luxury</p>
+            <h3 class="font-serif text-3xl font-bold">Doha, Qatar</h3>
+          </div>
+        </div>
+
+        <div class="p-8 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-baseline gap-2 pb-6 mb-6 border-b border-gray-100">
+              <span class="text-xs uppercase tracking-wider text-gray-500 font-semibold">Starting from</span>
+              <span class="font-serif text-3xl sm:text-4xl font-bold text-obsidian">₦2,700,000</span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm text-gray-700 mb-8">
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>4 Nights Luxury Hotel Stay</strong> in Doha with daily breakfast included</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Return Flight Options</strong> & private Hamad International Airport transfers</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Qatar Visa Processing Assistance</strong> & entry documentation support</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="check-circle-2" class="w-5 h-5 text-gold-600 shrink-0 mt-0.5"></i>
+                <span><strong>Doha City Tour, Souq Waqif</strong> & desert dune safari experience</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20want%20to%20book%20the%20Valentine's%20Qatar%20Package%20(13th%20-%2017th%20Feb%202027%2C%204%20nights%20starting%20from%20%E2%82%A62%2C700%2C000)."
+               target="_blank" rel="noopener noreferrer"
+               class="flex-1 bg-obsidian hover:bg-charcoal text-white font-semibold py-3.5 px-6 rounded-xl text-center transition flex items-center justify-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-gold-400"></i>
+              Book Qatar on WhatsApp
+            </a>
+            <a href="mailto:contact@wakaultiverse.com?subject=Valentine's%20Qatar%20Package%20Inquiry%20(Feb%2013-17%2C%202027)"
+               class="py-3.5 px-5 rounded-xl border border-gray-300 hover:border-obsidian text-obsidian font-medium text-center transition text-sm flex items-center justify-center gap-1.5">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+              Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Services: Local Flights & Visa Assistance -->
+  <section class="bg-obsidian text-white py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-gold-400 font-bold text-xs uppercase tracking-[0.25em]">Everyday Travel Solutions</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2">Domestic Flights & Global Visas</h2>
+        <p class="text-gray-400 mt-4 text-sm sm:text-base">
+          Fast ticketing across all Nigerian airports and structured documentation support for international visa applications.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-10">
+        <!-- Local Flight Bookings in Nigeria -->
+        <div id="flights" class="bg-charcoal border border-white/10 rounded-3xl p-8 sm:p-10">
+          <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 mb-6">
+            <i data-lucide="plane" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-3">Local Flight Bookings in Nigeria</h3>
+          <p class="text-gray-400 text-sm leading-relaxed mb-6">
+            Instant seat reservations and best-available fares across Air Peace, Ibom Air, ValueJet, United Nigeria, Aero Contractors, and Arik Air—covering Lagos, Abuja, Port Harcourt, Owerri, Enugu, Kano, Asaba, and Uyo.
+          </p>
+
+          <!-- Interactive Flight Quote Builder -->
+          <form id="flight-form" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Departure City</label>
+                <select id="flight-from" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
+                  <option value="Lagos (LOS)">Lagos (LOS)</option>
+                  <option value="Abuja (ABV)">Abuja (ABV)</option>
+                  <option value="Port Harcourt (PHC)">Port Harcourt (PHC)</option>
+                  <option value="Owerri (QOW)">Owerri (QOW)</option>
+                  <option value="Enugu (ENU)">Enugu (ENU)</option>
+                  <option value="Kano (KAN)">Kano (KAN)</option>
+                  <option value="Asaba (ABB)">Asaba (ABB)</option>
+                  <option value="Uyo (QUO)">Uyo (QUO)</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Destination City</label>
+                <select id="flight-to" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
+                  <option value="Abuja (ABV)">Abuja (ABV)</option>
+                  <option value="Lagos (LOS)">Lagos (LOS)</option>
+                  <option value="Port Harcourt (PHC)">Port Harcourt (PHC)</option>
+                  <option value="Owerri (QOW)">Owerri (QOW)</option>
+                  <option value="Enugu (ENU)">Enugu (ENU)</option>
+                  <option value="Kano (KAN)">Kano (KAN)</option>
+                  <option value="Asaba (ABB)">Asaba (ABB)</option>
+                  <option value="Uyo (QUO)">Uyo (QUO)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Preferred Travel Date</label>
+                <input type="date" id="flight-date" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Trip Type & Passengers</label>
+                <select id="flight-passengers" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
+                  <option value="One-Way • 1 Adult">One-Way • 1 Adult</option>
+                  <option value="Round-Trip • 1 Adult">Round-Trip • 1 Adult</option>
+                  <option value="Round-Trip • 2 Adults">Round-Trip • 2 Adults</option>
+                  <option value="Group / Corporate Booking">Group / Corporate Booking</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit"
+                    class="w-full gold-gradient text-obsidian font-bold py-3.5 px-6 rounded-xl hover:opacity-95 transition flex items-center justify-center gap-2 mt-2">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              Request Flight Quote on WhatsApp
+            </button>
+          </form>
+        </div>
+
+        <!-- Visa Assistance -->
+        <div id="visa" class="bg-charcoal border border-white/10 rounded-3xl p-8 sm:p-10 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 mb-6">
+              <i data-lucide="globe" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-3">Global Visa Assistance</h3>
+            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+              Professional end-to-end visa processing support—from eligibility assessment and document checklist verification to form filling, hotel/flight itinerary reservations, and embassy appointment scheduling.
+            </p>
+
+            <div class="grid grid-cols-2 gap-3 text-xs text-gray-300 mb-6">
+              <div class="bg-obsidian/70 border border-white/10 rounded-xl p-3 flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                <span>Schengen (Italy, Spain, France)</span>
+              </div>
+              <div class="bg-obsidian/70 border border-white/10 rounded-xl p-3 flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                <span>UK, USA & Canada Visas</span>
+              </div>
+              <div class="bg-obsidian/70 border border-white/10 rounded-xl p-3 flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                <span>Qatar, UAE & Saudi Arabia</span>
+              </div>
+              <div class="bg-obsidian/70 border border-white/10 rounded-xl p-3 flex items-center gap-2.5">
+                <i data-lucide="check" class="w-4 h-4 text-gold-400 shrink-0"></i>
+                <span>Malaysia, Singapore & Africa</span>
+              </div>
+            </div>
+          </div>
+
+          <form id="visa-form" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Destination Country</label>
+                <input type="text" id="visa-country" placeholder="e.g., Italy, Spain, Singapore, UK" required
+                       class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-gold-400" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-gray-400 mb-1.5">Visa Category</label>
+                <select id="visa-type" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-gold-400">
+                  <option value="Tourist / Holiday Visa">Tourist / Holiday Visa</option>
+                  <option value="Business / Conference Visa">Business / Conference Visa</option>
+                  <option value="Study Visa Advisory">Study Visa Advisory</option>
+                  <option value="Family / Group Application">Family / Group Application</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit"
+                    class="w-full bg-white text-obsidian hover:bg-gray-100 font-bold py-3.5 px-6 rounded-xl transition flex items-center justify-center gap-2">
+              <i data-lucide="file-check-2" class="w-4 h-4 text-gold-600"></i>
+              Start Visa Consultation on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="bg-alabaster border-t border-gray-200 pt-20 pb-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="bg-obsidian text-white rounded-3xl p-8 sm:p-14 mb-16 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <div class="max-w-xl">
+          <span class="text-gold-400 font-bold text-xs uppercase tracking-[0.25em]">24/7 Concierge Desk</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-3">Ready to Lock In Your Trip?</h2>
+          <p class="text-gray-300 text-sm sm:text-base">
+            Reach our travel desk directly on WhatsApp for rapid quotes, custom couple or group packages, corporate flight management, or visa document reviews.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 w-full lg:w-auto">
+          <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20would%20like%20to%20book%20a%20travel%20service." target="_blank" rel="noopener noreferrer"
+             class="gold-gradient text-obsidian font-bold px-7 py-4 rounded-2xl flex items-center justify-center gap-2.5 hover:opacity-95 transition whitespace-nowrap">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            +234 902 150 5584
+          </a>
+          <a href="mailto:contact@wakaultiverse.com"
+             class="bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold px-7 py-4 rounded-2xl flex items-center justify-center gap-2.5 transition whitespace-nowrap">
+            <i data-lucide="mail" class="w-5 h-5 text-gold-400"></i>
+            contact@wakaultiverse.com
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+        <div class="flex items-center gap-2">
+          <span class="font-serif font-bold text-obsidian tracking-wider">WAKAULTIVERSE</span>
+          <span>•</span>
+          <span>wakaultiverse.com</span>
+        </div>
+        <p>&copy; <span id="year"></span> WakaUltiverse Travel & Concierge. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/2349021505584?text=Hello%20WakaUltiverse%2C%20I%20have%20an%20inquiry."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-4 rounded-full shadow-2xl flex items-center gap-2.5 transition transform hover:scale-105">
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+    <span class="hidden sm:inline font-semibold text-sm pr-1">Chat on WhatsApp</span>
+  </a>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Package Category Filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const packageCards = document.querySelectorAll('.package-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selected = btn.dataset.filter;
+
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-obsidian', 'text-white');
+          b.classList.add('bg-white', 'text-obsidian', 'border', 'border-gray-300');
+        });
+        btn.classList.remove('bg-white', 'text-obsidian', 'border', 'border-gray-300');
+        btn.classList.add('bg-obsidian', 'text-white');
+
+        packageCards.forEach(card => {
+          const categories = card.dataset.category.split(' ');
+          if (selected === 'all' || categories.includes(selected)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Local Flight Quote -> WhatsApp
+    document.getElementById('flight-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const from = document.getElementById('flight-from').value;
+      const to = document.getElementById('flight-to').value;
+      const date = document.getElementById('flight-date').value || 'Flexible Date';
+      const passengers = document.getElementById('flight-passengers').value;
+
+      const message = `Hello WakaUltiverse, I would like a Nigerian local flight quote:\n• Route: ${from} to ${to}\n• Date: ${date}\n• Details: ${passengers}`;
+      window.open(`https://wa.me/2349021505584?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    });
+
+    // Visa Assistance -> WhatsApp
+    document.getElementById('visa-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const country = document.getElementById('visa-country').value.trim();
+      const visaType = document.getElementById('visa-type').value;
+
+      const message = `Hello WakaUltiverse, I need Visa Assistance:\n• Destination Country: ${country}\n• Visa Category: ${visaType}`;
+      window.open(`https://wa.me/2349021505584?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
